@@ -1,0 +1,27 @@
+:root {
+  --bg: #fbf7ef;
+  --ink: #2f2a24;
+  --muted: #6f665b;
+  --mint: #c9ead6;
+  --link: #2f7a52;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", "Noto Sans", sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 24px 20px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+header img { border-radius: 16px; }
+nav a { color: var(--link); }
+article { padding-top: 16px; }
+article + article { margin-top: 48px; border-top: 2px dashed #e4dccd; padding-top: 40px; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+.meta { color: var(--muted); margin: 0 0 20px; }
+.summary { background: var(--mint); border-radius: 14px; padding: 14px 18px; margin: 20px 0; }
+ul { padding-left: 1.3em; }
+li { margin: 4px 0; }
+a { color: var(--link); }
